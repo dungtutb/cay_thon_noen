@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,12 +16,20 @@
             font-family: 'Arial', sans-serif;
             overflow: hidden;
             background: linear-gradient(135deg, #0a0e27 0%, #1a1a3e 100%);
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: 100vh;
         }
 
         #container {
             width: 100vw;
             height: 100vh;
             position: relative;
+            display: block;
+            margin: 0;
+            padding: 0;
+            border: none;
         }
 
         #info {
@@ -120,7 +129,7 @@
             color: white;
             font-size: 20px;
             margin-top: 15px;
-            text-shadow: 0 0 10px rgba(0,0,0,0.5);
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
             font-weight: bold;
         }
 
@@ -136,6 +145,7 @@
         }
     </style>
 </head>
+
 <body>
     <div id="container"></div>
     <div id="loading" style="display: none;"></div>
@@ -144,7 +154,7 @@
         <h1>✨ Cây Thông Ánh Sáng</h1>
         <p>🖱️ <strong>Chuột:</strong> Kéo: Xoay, Cuộn: Zoom, Click vật trang trí: Hiện quà</p>
         <p>✋ <strong>Tay:</strong> Nắm: Phóng to, Mở: Thu nhỏ</p>
-        
+
         <div id="controls">
             <button class="control-btn" id="centerBtn">🎯 Vào Giữa</button>
             <button class="control-btn" id="autoRotateBtn">🔄 Xoay</button>
@@ -159,10 +169,10 @@
     <video id="video" autoplay playsinline></video>
     <div id="status"></div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.babylonjs.com/babylon.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
     <script src="app.js"></script>
 </body>
+
 </html>
